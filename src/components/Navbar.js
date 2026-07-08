@@ -41,15 +41,15 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <Link to="/" className="font-bold text-text flex items-center gap-1 sm:gap-2">
-            <img src={logo} alt="Logo" className="h-16 sm:h-20 md:h-24 w-auto" />
+            <img src={logo} alt="Logo" className="h-12 sm:h-14 md:h-16 w-auto" />
 
             <div className="flex items-baseline">
-              <span className="text-xl sm:text-2xl md:text-3xl">Riyan</span>
-              <span className="text-xl sm:text-2xl md:text-3xl ml-1 md:ml-2">Purifiers</span>
+              <span className="text-xl sm:text-2xl md:text-2xl">Riyan</span>
+              <span className="text-xl sm:text-2xl md:text-2xl ml-1 md:ml-2">Purifiers</span>
             </div>
           </Link>
 
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center space-x-8">
             <div className="flex space-x-6">
               {links.map((link) => {
                 const active = isActive(link.path);
@@ -74,7 +74,7 @@ const Navbar = () => {
             </div>
           </div>
 
-          <div className="md:hidden flex items-center">
+          <div className="lg:hidden flex items-center">
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="text-text hover:text-primary focus:outline-none"
@@ -87,7 +87,7 @@ const Navbar = () => {
 
       {/* Mobile menu */}
       {isOpen && (
-        <div className="md:hidden bg-white border-b border-gray-100 shadow-lg absolute w-full">
+        <div className="lg:hidden bg-white border-b border-gray-100 shadow-lg absolute w-full">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             {links.map((link) => {
               const active = isActive(link.path);
