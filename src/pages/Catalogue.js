@@ -3,6 +3,7 @@ import { Filter, Send } from 'lucide-react';
 import emailjs from '@emailjs/browser';
 import { motion, AnimatePresence } from 'framer-motion';
 import { products } from '../data/products';
+import SEO from '../components/SEO';
 
 const categories = [
   'All Products',
@@ -96,6 +97,12 @@ const Catalogue = () => {
 
   return (
     <div className="pt-20 min-h-screen bg-bg">
+      <SEO
+        title="Water Purifier Catalogue Chennai | Domestic & Industrial RO Systems - Riyan Purifiers"
+        description="Browse Riyan Purifiers catalogue in Chennai: 12 LPH to 80 LPH domestic RO purifiers, industrial RO plants, water dispensers, iron removers, and water softeners with installation & service across Chennai."
+        keywords="RO Water Purifier Catalogue Chennai, Domestic RO 12 LPH Chennai, Industrial RO System Chennai, Water Dispenser Chennai, Iron Remover Chennai, Water Softener Chennai, Riyan Purifiers Catalogue"
+        path="/catalogue"
+      />
       {/* Banner */}
       <div className="bg-text text-white py-16 px-4">
         <div className="max-w-7xl mx-auto text-center">
@@ -104,7 +111,7 @@ const Catalogue = () => {
             animate={{ opacity: 1, y: 0 }}
             className="text-3xl md:text-5xl font-bold mb-4"
           >
-            Our Product Catalogue
+            Water Purifier Catalogue — Chennai
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -112,7 +119,7 @@ const Catalogue = () => {
             transition={{ delay: 0.1 }}
             className="text-lg text-gray-300 max-w-2xl mx-auto"
           >
-            Explore our wide range of advanced water purifiers designed to provide safe, clean, and healthy drinking water.
+            Explore our domestic and industrial RO systems, water dispensers, iron removers, and water softeners available with doorstep delivery and installation across Chennai.
           </motion.p>
         </div>
       </div>
@@ -211,7 +218,8 @@ const Catalogue = () => {
               <div className="h-56 overflow-hidden relative flex items-center justify-center p-4">
                 <img
                   src={product.image}
-                  alt={product.name}
+                  alt={`${product.name} - ${product.category} in Chennai`}
+                  loading="lazy"
                   className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500 mix-blend-multiply"
                 />
                 <div className="absolute top-4 left-4 flex flex-col items-start gap-2">

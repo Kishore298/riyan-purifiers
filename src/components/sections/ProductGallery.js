@@ -42,9 +42,9 @@ const ProductGallery = () => {
     <section className="py-24 bg-bg overflow-hidden relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-12">
         <div className="text-center">
-          <h3 className="text-primary font-bold tracking-widest uppercase mb-4">Our Products</h3>
+          <p className="text-primary font-bold tracking-widest uppercase mb-4">Our Products</p>
           <h2 className="text-xl md:text-4xl font-extrabold text-text">
-            Explore Our Product Range
+            RO Water Purifiers &amp; Systems Available in Chennai
           </h2>
         </div>
       </div>
@@ -68,7 +68,8 @@ const ProductGallery = () => {
               <div className="h-72 flex items-center justify-center p-4 bg-white/50 backdrop-blur-sm">
                 <img
                   src={product.image}
-                  alt={`Product ${product.id}`}
+                  alt={`Riyan Purifiers RO Water Purifier Model ${product.id} in Chennai`}
+                  loading="lazy"
                   className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500 mix-blend-multiply"
                 />
               </div>

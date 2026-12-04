@@ -1,8 +1,14 @@
 import React from 'react';
+import SEO from '../components/SEO';
 
 const Terms = () => {
   return (
     <div className="font-sans text-gray-800 leading-relaxed pb-20 bg-white">
+      <SEO
+        title="Terms and Conditions | Riyan Purifiers Chennai"
+        description="Terms and Conditions for Riyan Purifiers RO water purifier sales, installation, repair, and AMC services in Chennai."
+        path="/terms-conditions"
+      />
       <section className="bg-gradient-to-br from-primary to-emerald-800 text-white pt-28 pb-16 text-center mb-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-4xl md:text-5xl font-extrabold mb-3">Terms and Conditions</h1>
@@ -120,6 +126,8 @@ const Terms = () => {
           <p className="mb-4 text-justify">If you have any questions about these Terms and Conditions, You can contact us:</p>
           <ul className="space-y-2">
             <li className="mb-2">By email: <a className="text-primary font-semibold hover:underline" href="mailto:contact@riyanpurifiers.com" onClick={() => window.fbq && window.fbq('track', 'Contact', { method: 'Email' })}>contact@riyanpurifiers.com</a></li>
+            <li className="mb-2">By phone: <a className="text-primary font-semibold hover:underline" href="tel:+917550112122" onClick={() => window.fbq && window.fbq('track', 'Contact', { method: 'Phone' })}>+91 75501 12122</a></li>
+            <li className="mb-2">By address: <span>11/61, 2nd Street, Kumaran Nagar, Virugambakkam, Chennai - 92</span></li>
             <li className="mb-2">By visiting this page on our website: <a className="text-primary font-semibold hover:underline" href="https://riyanpurifiers.com/" target="_blank" rel="noopener noreferrer">https://riyanpurifiers.com/</a></li>
           </ul>
         </div>

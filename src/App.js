@@ -6,6 +6,7 @@ import Home from './pages/Home';
 import Catalogue from './pages/Catalogue';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsConditions from './pages/TermsConditions';
+import NotFound from './pages/NotFound';
 import { FaWhatsapp } from 'react-icons/fa';
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
             <Route path="/catalogue" element={<Catalogue />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/terms-conditions" element={<TermsConditions />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
         <Footer />

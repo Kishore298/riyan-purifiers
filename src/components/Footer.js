@@ -14,13 +14,14 @@ const Footer = () => {
               <span className="text-primary">Riyan</span> Purifiers
             </h2>
             <p className="text-gray-400 mb-6">
-              20+ Years of Experience in providing premium RO Water Purifier solutions to homes and businesses.
+              20+ Years of Experience in providing premium RO Water Purifier sales, installation, repair &amp; AMC solutions across Chennai.
             </p>
             <div className="flex space-x-4">
               <a
                 href="https://www.instagram.com/riyanpurifier?igsh=bDd0bWE1d281Mjdl"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Riyan Purifiers on Instagram"
                 className="glass-pill group transition-all duration-300 hover:bg-gradient-to-r hover:from-pink-500 hover:via-red-500 hover:to-yellow-500 hover:text-white hover:border-transparent"
               >
                 <FaInstagram
@@ -33,6 +34,7 @@ const Footer = () => {
                 href="https://www.facebook.com/people/Riyan-Purifiers/61579686325976/?rdid=Fn47Ls7GjglfQ3EO&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Kiyyw9tEo%2F"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Riyan Purifiers on Facebook"
                 className="glass-pill group transition-all duration-300 hover:bg-[#1877F2] hover:text-white hover:border-transparent"
               >
                 <FaFacebookF
@@ -45,6 +47,7 @@ const Footer = () => {
                 href="https://www.youtube.com/@resalesproperties"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Riyan Purifiers on YouTube"
                 className="glass-pill group transition-all duration-300 hover:bg-[#FF0000] hover:text-white hover:border-transparent"
               >
                 <FaYoutube
@@ -57,6 +60,7 @@ const Footer = () => {
                 href="https://wa.me/917550112122"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Chat with Riyan Purifiers on WhatsApp"
                 onClick={() => window.fbq && window.fbq('track', 'Contact', { method: 'WhatsApp' })}
                 className="glass-pill group transition-all duration-300 hover:bg-[#25D366] hover:text-white hover:border-transparent"
               >
@@ -94,7 +98,10 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-gray-400">
                 <MapPin className="text-primary flex-shrink-0 mt-1" size={20} />
-                <span>Tamil Nadu, India</span>
+                <address className="not-italic leading-relaxed">
+                  11/61, 2nd Street, Kumaran Nagar,<br />
+                  Virugambakkam, Chennai - 92
+                </address>
               </li>
 
               <li className="flex items-center gap-3 text-gray-400">

@@ -47,34 +47,34 @@ const Achievements = () => {
             transition={{ duration: 0.8 }}
             className="text-center lg:text-left"
           >
-            <h3 className="text-primary font-bold tracking-widest uppercase mb-4 flex items-center justify-center lg:justify-start gap-2">
+            <p className="text-primary font-bold tracking-widest uppercase mb-4 flex items-center justify-center lg:justify-start gap-2">
               <span className="w-8 h-1 bg-primary rounded-full hidden lg:block"></span>
               Our Achievements
-            </h3>
+            </p>
 
             <h2 className="text-xl md:text-4xl font-extrabold text-text mb-12">
-              Numbers That Speak For Us
+              Numbers That Speak For Us Across Chennai
             </h2>
 
             <div className="space-y-10 flex flex-col items-center lg:items-start">
               <div className="w-full text-center lg:text-left">
-                <h4 className="text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-400 mb-2 flex items-baseline justify-center lg:justify-start">
+                <p className="text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-400 mb-2 flex items-baseline justify-center lg:justify-start">
                   <Counter from={0} to={6958} /> <span className="text-4xl ml-1">+</span>
-                </h4>
+                </p>
                 <p className="text-lg md:text-xl text-gray-600 font-medium uppercase tracking-wider">Trusted Clients</p>
               </div>
 
               <div className="w-full text-center lg:text-left">
-                <h4 className="text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-400 mb-2 flex items-baseline justify-center lg:justify-start">
+                <p className="text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-400 mb-2 flex items-baseline justify-center lg:justify-start">
                   <Counter from={0} to={9953} /> <span className="text-4xl ml-1">+</span>
-                </h4>
+                </p>
                 <p className="text-lg md:text-xl text-gray-600 font-medium uppercase tracking-wider">Total Installations</p>
               </div>
 
               <div className="w-full text-center lg:text-left">
-                <h4 className="text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-400 mb-2 flex items-baseline justify-center lg:justify-start">
+                <p className="text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-400 mb-2 flex items-baseline justify-center lg:justify-start">
                   <Counter from={0} to={8500} /> <span className="text-4xl ml-1">+</span>
-                </h4>
+                </p>
                 <p className="text-lg md:text-xl text-gray-600 font-medium uppercase tracking-wider">Total Sales & Services</p>
               </div>
             </div>
@@ -91,7 +91,7 @@ const Achievements = () => {
             <div className="relative rounded-3xl overflow-hidden shadow-2xl">
               <img
                 src={numbers}
-                alt="Our Technicians"
+                alt="Riyan Purifiers RO Water Purifier Technicians in Chennai"
                 className="w-full h-[400px] md:h-[600px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-tr from-primary/30 to-transparent mix-blend-overlay"></div>

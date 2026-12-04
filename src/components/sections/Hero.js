@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import heroBanner from "../../assets/images/water-purifiers.png";
@@ -55,19 +56,23 @@ const Hero = () => {
               20+ Years of Experience
             </div>
 
-            <h2 className="text-xl md:text-2xl font-bold text-gray-600 mb-2 uppercase tracking-wide">
-              RO Purifier Sales & Services
-            </h2>
+            <p className="text-base md:text-xl font-bold text-gray-600 mb-2 uppercase tracking-wide">
+              RO Purifier Sales &amp; Services in Chennai
+            </p>
 
-            <h1 className="text-xl md:text-3xl lg:text-4xl font-extrabold text-text leading-tight mb-8">
+            <h1 className="text-xl md:text-3xl lg:text-4xl font-extrabold text-text leading-tight mb-4">
               Trusted RO Water Purifier <br />
-              <span className="text-gradient">Sales, Installation, Repair & AMC</span> Services
+              <span className="text-gradient">Sales, Installation, Repair &amp; AMC</span> in Chennai
             </h1>
 
+            <p className="text-gray-600 text-base md:text-lg mb-8 max-w-xl">
+              Domestic &amp; commercial RO systems, water softeners, iron removers, and doorstep service across Virugambakkam and all Chennai neighborhoods.
+            </p>
+
             <div className="flex flex-wrap gap-4 md:gap-4">
-              <a href="/catalogue" className="bg-primary hover:bg-primary-light text-white font-bold py-3 px-4 md:py-4 md:px-8 rounded-full shadow-lg shadow-primary/30 transition-all transform hover:-translate-y-1 flex items-center gap-2 text-base md:text-lg">
+              <Link to="/catalogue" className="bg-primary hover:bg-primary-light text-white font-bold py-3 px-4 md:py-4 md:px-8 rounded-full shadow-lg shadow-primary/30 transition-all transform hover:-translate-y-1 flex items-center gap-2 text-base md:text-lg">
                 Explore Products <ArrowRight size={20} />
-              </a>
+              </Link>
               <a href="#contact" className="glass-panel hover:bg-white/80 text-text font-bold py-3 px-4 md:py-4 md:px-8 rounded-full transition-all flex items-center justify-center text-base md:text-lg">
                 Contact Us
               </a>
@@ -84,7 +89,7 @@ const Hero = () => {
             <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent rounded-full filter blur-3xl animate-pulse"></div>
             <img
               src={heroBanner}
-              alt="Premium Water Purifier"
+              alt="RO Water Purifier Sales and Service in Chennai - Riyan Purifiers"
               className="relative z-10 w-full object-contain drop-shadow-2xl animate-fade-up"
             />
 

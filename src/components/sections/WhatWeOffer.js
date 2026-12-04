@@ -5,22 +5,22 @@ import { Droplet, ShieldCheck, Settings, Wrench } from 'lucide-react';
 const offers = [
   {
     title: 'RO Purification',
-    description: 'Advanced Reverse Osmosis technology that removes 99% of impurities, chemicals and microorganisms.',
+    description: 'Advanced Reverse Osmosis systems calibrated for Chennai Metro and high-TDS borewell water, removing 99% of impurities.',
     icon: <Droplet size={40} className="text-primary" />
   },
   {
-    title: 'UV Sterilization',
-    description: 'Ultra-violet light sterilization kills harmful bacteria and viruses to ensure safe drinking water.',
+    title: 'UV & Copper Filtration',
+    description: 'Multi-stage UV sterilization and copper enrichment that eliminates harmful bacteria and viruses for safe drinking water.',
     icon: <ShieldCheck size={40} className="text-primary" />
   },
   {
-    title: 'Annual Maintenance',
-    description: 'Professional AMC plans with regular filter changes, sanitisation and performance checks.',
+    title: 'RO AMC Plans in Chennai',
+    description: 'Affordable Annual Maintenance Contracts with scheduled filter changes, membrane checks, and full system sanitization.',
     icon: <Settings size={40} className="text-primary" />
   },
   {
-    title: 'Repair & Service',
-    description: 'Expert technicians for all brands. Quick repair turnaround with genuine spare parts guaranteed.',
+    title: 'Same-Day Repair & Service',
+    description: 'Expert RO technicians serving all Chennai neighborhoods with quick repair turnaround and genuine spare parts.',
     icon: <Wrench size={40} className="text-primary" />
   }
 ];
@@ -35,9 +35,9 @@ const WhatWeOffer = () => {
 
         {/* Section Header */}
         <div className="text-center mb-16">
-          <h3 className="text-primary font-bold tracking-widest uppercase mb-4">What We Offer</h3>
+          <p className="text-primary font-bold tracking-widest uppercase mb-4">What We Offer</p>
           <h2 className="text-xl md:text-4xl font-extrabold text-text">
-            Professional Water Purifier Solutions
+            Water Purifier Sales &amp; Service Solutions in Chennai
           </h2>
         </div>
 

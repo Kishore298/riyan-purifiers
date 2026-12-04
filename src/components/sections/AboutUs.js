@@ -19,7 +19,7 @@ const AboutUs = () => {
             <div className="relative rounded-3xl">
               <img
                 src={experience}
-                alt="About"
+                alt="Riyan Purifiers - 20+ Years of RO Water Purifier Service in Chennai"
                 className="w-[90%] md:w-[75%] mx-auto rounded-[20px] shadow-[0_20px_50px_rgba(0,0,0,0.12)]"
               />
             </div>
@@ -45,22 +45,22 @@ const AboutUs = () => {
             transition={{ duration: 0.8 }}
             className="text-center lg:text-left"
           >
-            <h3 className="text-primary font-bold tracking-widest uppercase mb-4 flex items-center justify-center lg:justify-start gap-2">
+            <p className="text-primary font-bold tracking-widest uppercase mb-4 flex items-center justify-center lg:justify-start gap-2">
               <span className="w-8 h-1 bg-primary rounded-full hidden lg:block"></span>
               About Us
-            </h3>
+            </p>
 
             <h2 className="text-xl md:text-4xl font-extrabold text-text mb-6 leading-tight">
-              20 Years of Experience
-              <span className="text-gray-500"> in the Water Purifier Industry</span>
+              20+ Years of Experience
+              <span className="text-gray-500"> Serving Chennai's Water Purifier Needs</span>
             </h2>
 
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-              We have been providing premium RO Water Purifier solutions to homes and businesses for more than 20 years.
+              Based in Virugambakkam, Chennai, Riyan Purifiers has been delivering reliable domestic and industrial RO water purifier solutions to homes, apartments, and businesses across Chennai for over 20 years.
             </p>
 
             <p className="text-lg text-gray-600 mb-10 leading-relaxed">
-              From sales and installation to maintenance and repairs, we are your trusted partner for clean and safe drinking water.
+              Whether you rely on Chennai Metro water or high-TDS borewell water, we handle everything from new RO sales and installation to water softeners, iron removers, repairs, and Annual Maintenance Contracts (AMC).
             </p>
 
             {/* Feature Pills */}

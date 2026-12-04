@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Phone, Mail, Clock, Send } from 'lucide-react';
+import { Phone, Mail, Clock, Send, MapPin } from 'lucide-react';
 import emailjs from '@emailjs/browser';
 
 const ContactSection = () => {
@@ -33,10 +33,13 @@ const ContactSection = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div className="text-center mb-16">
-          <h3 className="text-primary font-bold tracking-widest uppercase mb-4">Contact Us</h3>
+          <p className="text-primary font-bold tracking-widest uppercase mb-4">Contact Us</p>
           <h2 className="text-xl md:text-4xl font-extrabold text-text">
-            Get In Touch With Us
+            Get In Touch With Us in Chennai
           </h2>
+          <p className="text-gray-600 mt-3 max-w-2xl mx-auto">
+            Visit our Virugambakkam center or request doorstep RO installation, repair, and AMC service anywhere in Chennai.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
@@ -72,10 +75,23 @@ const ContactSection = () => {
 
               <div className="flex items-start gap-4">
                 <div className="bg-primary/10 p-4 rounded-xl text-primary">
+                  <MapPin size={24} />
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-text mb-1">Office Address</h3>
+                  <address className="not-italic text-gray-600 leading-relaxed">
+                    11/61, 2nd Street, Kumaran Nagar,<br />
+                    Virugambakkam, Chennai - 92
+                  </address>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="bg-primary/10 p-4 rounded-xl text-primary">
                   <Clock size={24} />
                 </div>
                 <div>
-                  <h4 className="text-xl font-bold text-text mb-1">Working Hours</h4>
+                  <h3 className="text-xl font-bold text-text mb-1">Working Hours</h3>
                   <p className="text-gray-600">Mon - Sun: 9:00 AM - 8:00 PM</p>
                 </div>
               </div>
@@ -84,14 +100,14 @@ const ContactSection = () => {
             {/* Google Map Embedded */}
             <div className="w-full h-80 rounded-2xl overflow-hidden shadow-lg border border-gray-100">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.059296538965!2d76.9947547!3d11.0207198!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba8582b12361cf5%3A0x6b7fcabdfdc51d45!2sTamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                src="https://maps.google.com/maps?q=11%2F61%2C%202nd%20Street%2C%20Kumaran%20Nagar%2C%20Virugambakkam%2C%20Chennai%20600092&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Google Maps"
+                title="Riyan Purifiers - Virugambakkam, Chennai Location Map"
               ></iframe>
             </div>
           </motion.div>
